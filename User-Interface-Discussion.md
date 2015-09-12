@@ -10,4 +10,4 @@ Regardless of the UI, we have to determine how we are going to make use of it.
 - We will need a menu to allow the user to choose a level and provide a limit number of configurable options such as number of players.
 - We will also need a UI for the game itself. We need to design how the UI will function using a mouse (or other device) to choose a piece and location to clone or jump it.
 
-Please consider the different options and reply on this wiki in the form of comments.
+Please consider the different options and reply on this issue https://github.com/Wilfcastle/colonies/issues/
