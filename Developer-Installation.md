@@ -5,7 +5,7 @@ Requirements:
 * [Bower](http://bower.io/#install-bower) package manager
 
 Setup commands (run in the root of the project):  
-`
-pip install -r "requirements.txt"
-bower install
-`
+
+    pip install -r "requirements.txt"
+    bower install
+
