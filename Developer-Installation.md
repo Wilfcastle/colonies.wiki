@@ -30,10 +30,17 @@ Detailed Windows Setup
     * The easiest way to get Bower is to install [Node](https://nodejs.org/en/)
     * Then in the command prompt run `npm install -g bower`
 * Install [Postgres](http://www.enterprisedb.com/products-services-training/pgdownload#windows)
+    * When asked for a superuser password, use `postgres`
     * Using Stack Builder at the end of installation is not necessary
 * Add the Postgres bin to PATH manually. For me it was at `C:\Program Files\PostgreSQL\9.5\bin`. (There surely must be an easier way than manually doing this, but I didn't immediately see it)
 * In the root directory of the project, run `pip install -r "requirements.txt"`
     * If you get an error about `pg_config`, you likely need to restart your command prompt after adding Postgres to PATH
-    * If you get an error about `vcvarsall.bat`, you will need to install Visual Studio (at least the [Community edition](https://www.visualstudio.com/post-download-vs?sku=community&clcid=0x409)
-        * Be sure to install the option under "Programming Languages > Visual C++" (for C++ compiling of Python libraries)
+    * If you get an error about `vcvarsall.bat`, manually install [psycopg2](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
+        * In command prompt, run `pip install wheel`
+        * Download [psycopg2](http://www.lfd.uci.edu/~gohlke/pythonlibs/) (make sure you get it for the right version of Python and for the right architecture of your *Python* installation, or the install will give an error. It was `cp35` and `32bit` for me)
+        * In the directory with the downloaded file run `pip install <name of whl file>`
 * In the root directory of the project, run `bower install`
+* Run `createdb -U postgres colonies` and use `postgres` as the password
+* Run `py.test` in the root directory to insure all the tests pass
+* Run `python djangoproject\manage.py rumserver` to spin up the development server
+* Visit `127.0.0.1:8000` in a browser
