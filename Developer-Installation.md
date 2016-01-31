@@ -19,3 +19,13 @@ To test that everything is installed, the tests for the project can be run with 
     py.test
 
 Note: All tests on the master branch *should* be working. If your tests don't pass, either something is wrong with your install or someone committed non-passing code.
+
+Windows Setup (Detailed)
+------------------------
+
+* Install [Git](https://git-scm.com/download/win)
+* Install [Python 3](https://www.python.org/downloads/)
+    * Be sure to add Python 3 to PATH during installation
+* Install Bower
+    * The easiest way to get Bower is to install [Node](https://nodejs.org/en/)
+    * Then in the command prompt run `npm install -g bower`
