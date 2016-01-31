@@ -29,3 +29,10 @@ Windows Setup (Detailed)
 * Install Bower
     * The easiest way to get Bower is to install [Node](https://nodejs.org/en/)
     * Then in the command prompt run `npm install -g bower`
+* Install [Postgres](http://www.enterprisedb.com/products-services-training/pgdownload#windows)
+    * Using Stack Builder at the end of installation is not necessary
+* Add the Postgres bin to PATH manually. For me it was at `C:\Program Files\PostgreSQL\9.5\bin`. (There surely must be an easier way than manually doing this, but I didn't immediately see it)
+* In the root directory of the project, run `pip install -r "requirements.txt"`
+    * If you get an error about `pg_config`, you likely need to restart your command prompt after adding Postgres to PATH
+    * If you get an error about `vcvarsall.bat`, you will need to install Visual Studio (at least the [Community edition](https://www.visualstudio.com/post-download-vs?sku=community&clcid=0x409)
+* In the root directory of the project, run `bower install`
