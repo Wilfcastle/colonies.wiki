@@ -35,5 +35,5 @@ Detailed Windows Setup
 * In the root directory of the project, run `pip install -r "requirements.txt"`
     * If you get an error about `pg_config`, you likely need to restart your command prompt after adding Postgres to PATH
     * If you get an error about `vcvarsall.bat`, you will need to install Visual Studio (at least the [Community edition](https://www.visualstudio.com/post-download-vs?sku=community&clcid=0x409)
-        * Be sure to install the option under "Programming Languages > Tools for Python"
+        * Be sure to install the option under "Programming Languages > Visual C++" (for C++ compiling of Python libraries)
 * In the root directory of the project, run `bower install`
