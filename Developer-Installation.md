@@ -20,8 +20,8 @@ To test that everything is installed, the tests for the project can be run with 
 
 Note: All tests on the master branch *should* be working. If your tests don't pass, either something is wrong with your install or someone committed non-passing code.
 
-Windows Setup (Detailed)
-------------------------
+Detailed Windows Setup
+----------------------
 
 * Install [Git](https://git-scm.com/download/win)
 * Install [Python 3](https://www.python.org/downloads/)
@@ -35,4 +35,5 @@ Windows Setup (Detailed)
 * In the root directory of the project, run `pip install -r "requirements.txt"`
     * If you get an error about `pg_config`, you likely need to restart your command prompt after adding Postgres to PATH
     * If you get an error about `vcvarsall.bat`, you will need to install Visual Studio (at least the [Community edition](https://www.visualstudio.com/post-download-vs?sku=community&clcid=0x409)
+        * Be sure to install the option under "Programming Languages > Tools for Python"
 * In the root directory of the project, run `bower install`
