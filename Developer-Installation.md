@@ -37,7 +37,7 @@ Detailed Windows Setup
     * If you get an error about `pg_config`, you likely need to restart your command prompt after adding Postgres to PATH
     * If you get an error about `vcvarsall.bat`, manually install [psycopg2](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
         * In command prompt, run `pip install wheel`
-        * Download [psycopg2](http://www.lfd.uci.edu/~gohlke/pythonlibs/) (make sure you get it for the right version of Python and for the right architecture of your *Python* installation, or the install will give an error. It was `cp35` and `32bit` for me)
+        * Download [psycopg2](http://www.lfd.uci.edu/~gohlke/pythonlibs/) (make sure you get it for the right version of Python and for the right architecture of your *Python* installation, or the install will give an error. It was `cp35`[Python 3.5] and `32bit`[even though Windows is 64 bit, Python was the 32 bit version] for me. Search for `psycopg`)
         * In the directory with the downloaded file run `pip install <name of whl file>`
 * In the root directory of the project, run `bower install`
 * Run `createdb -U postgres colonies` and use `postgres` as the password
