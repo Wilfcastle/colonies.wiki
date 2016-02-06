@@ -42,5 +42,5 @@ Detailed Windows Setup
 * In the root directory of the project, run `bower install`
 * Run `createdb -U postgres colonies` and use `postgres` as the password
 * Run `py.test` in the root directory to insure all the tests pass
-* Run `python djangoproject\manage.py rumserver` to spin up the development server
+* Run `python djangoproject\manage.py runserver` to spin up the development server
 * Visit `127.0.0.1:8000` in a browser
