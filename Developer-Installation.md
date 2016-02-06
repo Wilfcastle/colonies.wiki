@@ -39,6 +39,7 @@ Detailed Windows Setup
         * In command prompt, run `pip install wheel`
         * Download [psycopg2](http://www.lfd.uci.edu/~gohlke/pythonlibs/) (make sure you get it for the right version of Python and for the right architecture of your *Python* installation, or the install will give an error. It was `cp35`[Python 3.5] and `32bit`[even though Windows is 64 bit, Python was the 32 bit version] for me. Search for `psycopg`)
         * In the directory with the downloaded file run `pip install <name of whl file>`
+* Clone the project by running `git clone https://github.com/Wilfcastle/colonies.git`
 * In the root directory of the project, run `bower install`
 * Run `createdb -U postgres colonies` and use `postgres` as the password
 * Run `py.test` in the root directory to insure all the tests pass
