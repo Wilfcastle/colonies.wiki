@@ -42,6 +42,7 @@ Detailed Windows Setup
 * Clone the project by running `git clone https://github.com/Wilfcastle/colonies.git`
 * In the root directory of the project, run `bower install`
 * Run `createdb -U postgres colonies` and use `postgres` as the password
+* Run `python djangoproject\manage.py migrate` to prep the database
 * Run `py.test` in the root directory to insure all the tests pass
 * Run `python djangoproject\manage.py runserver` to spin up the development server
 * Visit `127.0.0.1:8000` in a browser
